@@ -1,0 +1,2 @@
+
+This repository contains all the code I executed at Makerchip.com to build a RISC-V CPU CORE. The course "Building a RISC-V CPU Core" offered by Linux Foundation through edx is an amazing resource for the same. The processor has a support of base integer RV32I instruction format written in TL- Verilog on Makerchip platform.
